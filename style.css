@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    background-color: #eee;
+}
+
+.header{
+    padding: 5px;
+    background-color: #1f466d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.website-logo{
+    color: white;
+}
+
+.header-left-context{
+    margin: 0 40px;
+    display: flex;
+    width: 600px;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-links{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    font-size: 21px;
+}
+
+.nav-links a{
+    color: rgb(219, 215, 215);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover{
+    color: black;
+}
+
+.header .header-right-context{
+    margin: 0 40px;
+    color: white;
+}
+
+.header-name{
+    margin: 10px 0;
+    text-align: right;
+}
+
+.main{
+    margin: 20px 50px;
+}
+.menu{
+    padding: 20px 0;
+    width: 250px;
+    height: 500px;
+    background-color: white;
+    border: 3px solid #aaa;
+    border-radius: 10px;
+}
+
+.menu-section-logo{
+    margin: 10px 20px;
+}
+
+
+
+.menu-btns button{
+    font-size: 19px;
+    padding: 10px 25px;
+    border: none;
+    margin: 5px 0;
+    background-color: inherit;
+    text-align: left;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+.menu-btns .menu-btns-active,
+.menu-btns button:hover{
+    border-left: 5px solid blue;
+    background-color: rgba(218, 217, 227, 0.5);
+}
+
+
+.hero{
+    line-height: 1.4;
+    margin: 10px 0;
+    border: 3px solid blue;
+    background-color: white;
+    width: 900px;
+    padding: 50px 20px;
+    border-radius: 10px;
+}
+
+.hero-context{
+    font-size: 19px;
+}
+
+.hero-context-active{
+    color: rgb(5, 225, 137);
+}
+
+.section-logoes{
+    margin: 20px 0;
+}
+
