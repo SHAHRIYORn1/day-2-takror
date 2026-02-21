@@ -23,9 +23,8 @@ body{
 }
 
 .header-left-context{
-    margin: 0 40px;
+    gap: 80px;
     display: flex;
-    width: 600px;
     align-items: center;
     justify-content: space-between;
 }
@@ -113,3 +112,137 @@ body{
     margin: 20px 0;
 }
 
+.stats-container{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin: 20px 0;
+}
+
+.stats-box{
+    background-color: white;
+    width: 250px;
+    border: 3px solid #aaa;
+    border-radius: 10px;
+    padding: 25px 15px;
+    height: 120px;
+}
+.box-3,
+.box-2,
+.box-1-span{
+    color: rgb(9, 172, 9);
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.box-2{
+    color: rgb(210, 143, 18);
+}
+
+.box-3{
+    color: rgb(150, 17, 150);
+}
+
+.courses-container{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.courses-cards{
+    width: 250px;
+    border-radius: 10px;
+    height: auto;
+    line-height: 1.9;
+    background-color: white;
+}
+
+.card-top-2,
+.card-top-3,
+.card-top-1{
+    height: 150px;
+    background-color: blue;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    display: flex;
+    align-items: flex-end;    
+    justify-content: flex-end; 
+    padding: 15px;
+}
+
+.card-top-2{
+    background-color: #d11212;
+}
+
+.card-top-3{
+    background-color: #0aa70a;
+}
+
+.teg{
+    background-color: white;
+    padding: 3px 15px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 15px;
+}
+
+.card-body{
+    padding: 15px 10px;
+}
+
+
+.cards-name{
+    color: #aca0a1;
+}
+
+.progress{
+    width: 100%;
+    background-color: #eee;
+    height: 8px;
+}
+.percent-3,
+.percent-2,
+.percent{
+    width: 76%;
+    height: 100%;
+    background-color: rgb(21, 255, 0);
+}
+
+.percent-2{
+    width: 45%;
+}
+
+.percent-3{
+    width: 92%;
+}
+
+.percent-soni{
+    color: #1f466d;
+}
+
+.percent-soni-2{
+    color: #d11212;
+}
+
+.percent-soni-3{
+    color: #0aa70a;
+}
+
+.continue-btn{
+    padding: 10px 20px;
+    border: 2px solid #1616b7b6;
+    border-radius: 20px;
+    color: white;
+    font-weight: 600;
+    font-size: 17px;
+    background-color: #0080ff;
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    color: #aca0a1;
+    padding: 30px 0;
+}
